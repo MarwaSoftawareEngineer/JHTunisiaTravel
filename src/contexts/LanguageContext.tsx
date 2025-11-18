@@ -119,6 +119,7 @@ const translations: Record<Language, Record<string, string>> = {
     hotel4Title: 'Sidi Bou Said Luxury Villa',
     hotel4Location: 'Sidi Bou Said, Tunisia',
     hotel4Description: 'Experience ultimate luxury in a private villa overlooking the Mediterranean. This exclusive property offers personalized service and breathtaking views.',
+    
   },
   fr: {
     appName: 'Découvrir la Tunisie',

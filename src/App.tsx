@@ -16,6 +16,8 @@ import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import { LanguageProvider } from "./contexts/LanguageContext";
 import { FavoritesProvider } from "./contexts/FavoritesContext";
 import Auth from "./pages/Auth";
+import AdminLogin from "./pages/AdminLogin";
+import Dashboard from "./pages/Dashboard";
 
 const queryClient = new QueryClient();
 
@@ -34,6 +36,9 @@ const App = () => (
             <Route path="/favorites" element={<Favorites />} />
             <Route path="/profile" element={<Profile />} />
             <Route path="/auth" element={<Auth />} />
+            <Route path="/dashboard" element={<Dashboard />} />
+
+            <Route path="/login/admin" element={<AdminLogin />} />
             <Route path="/admin" element={<Admin />} />
             <Route path="/admin/bookings" element={<AdminBookings />} />
 

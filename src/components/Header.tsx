@@ -104,19 +104,21 @@ export const Header = () => {
               ))}
             </DropdownMenuContent>
           </DropdownMenu>
+            <Link to="/auth">
 
           <Button
             variant="ghost"
             size="sm"
             className="gap-2 hover:bg-primary/10 transition-all hover:scale-105"
-            onClick={() => {
-              setShowLogin(true);
-              setStep(1);
-            }}
-          >
+            // onClick={() => {
+            //   setShowLogin(true);
+            //   setStep(1);
+            // }}
+          >       
             <LogIn className="h-4 w-4" />
             <span className="hidden sm:inline">{t('Login')}</span>
           </Button>
+          </Link>
         </div>
       </div>
 

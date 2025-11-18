@@ -2,6 +2,7 @@ import { useState } from "react";
 import { User, Mail, CreditCard } from "lucide-react";
 import { Header } from "../components/Header";
 import { useLanguage } from "../contexts/LanguageContext";
+import Footer from "../components/Footer";
 
 export default function ProfileForm() {
   const { t } = useLanguage();
@@ -168,19 +169,7 @@ export default function ProfileForm() {
         </div>
       </div>
 
-      <footer className="border-t bg-muted/30 w-full">
-        <div className="px-4 py-12 text-center">
-          <div className="flex items-center justify-center gap-2 mb-4">
-            <span className="text-3xl">🇹🇳</span>
-            <h3 className="text-xl font-playfair font-bold text-primary">
-              {t('appName')}
-            </h3>
-          </div>
-          <p className="text-muted-foreground text-sm">
-            {t('copyright')}
-          </p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
